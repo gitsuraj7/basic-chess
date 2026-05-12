@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Chess</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1>Basic Chess</h1>
+        <div id="board" class="board"></div>
+        <div id="status">White's turn</div>
+        <button id="undo-btn">Undo</button>
+        <button id="reset-btn">New Game</button>
+        <div id="history-container">
+            <h3>History</h3>
+            <div id="history"></div>
+        </div>
+        <p style="margin-top: 20px; font-size: 0.8em; color: #666;">made by suraj</p>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+    <script src="pieces.js"></script>
+    <script src="chess_logic.js"></script>
+    <script src="ui.js"></script>
+</body>
+</html>
